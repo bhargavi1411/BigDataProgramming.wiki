@@ -19,6 +19,7 @@ Now to read the first 10 lines from the output file we got from appending the tw
 >>hdfs dfs -cat /hadoopfiles/output.txt| head -10
 
 similarly to read the last 10 lines we use the following command
+
 >>hdfs dfs -cat /hadoopfiles/output.txt| tail -10
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/Screen%20Shot%202019-08-23%20at%207.54.13%20PM.png?raw=true)
