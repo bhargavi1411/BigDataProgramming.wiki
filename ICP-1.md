@@ -24,6 +24,15 @@ similarly to read the last 10 lines we use the following command
 
 Now we have create the third file and append it to the first two files
 For that I have created a file sample.txt and placed a text inside it.
-Now we have to append this sample.txt with 
+We have loaded sample.txt into hadoop files using the following command
+>>hdfs dfs -copyFromLocal Desktop/ICP1/sample.txt /hadoopfiles
+
+Now we have to append this sample1.txt with other two files and save it into a new file using the following command
+>>hdfs dfs -cat /hadoopfiles/shakespeare.txt /hadoopfiles/word_list.txt /hadoopfiles/sample1.txt| hdfs dfs -put - /hadoopfiles/output2.txt
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/Virtal%20box.png?raw=true)
+
+We can display the first 5 and last 5 lines from output2.txt to check the three files have successfully appended using the commands:
+>>
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/Screen%20Shot%202019-08-24%20at%201.45.12%20PM.png?raw=true)
