@@ -23,3 +23,7 @@ similarly to read the last 10 lines we use the following command
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/Screen%20Shot%202019-08-23%20at%207.54.13%20PM.png?raw=true)
 
 Now we have create the third file and append it to the first two files
+For that I have created a file sample.txt and placed a text inside it.
+Now we have to append this sample.txt with 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/Virtal%20box.png?raw=true)
