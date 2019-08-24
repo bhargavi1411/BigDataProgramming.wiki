@@ -9,6 +9,7 @@ Next we have created a directory named hadoopfiles using the following command
 
 To load the files shakespeare.txt and word_list.txt we have used the following command
 >>hdfs dfs copyFromLocal Desktop/ICP1/shakespeare.txt /hadoopfiles/
+
 >>hdfs dfs copyFromLocal Desktop/ICP1/word_list.txt /hadoopfiles/
 
 Now we have appended the two files and copied the output into a new file using the command
@@ -34,6 +35,7 @@ Now we have to append this sample1.txt with other two files and save it into a n
 
 We can display the first 5 and last 5 lines from output2.txt to check the three files have successfully appended using the commands:
 >>hdfs dfs -cat /hadoopfiles/output2.txt| tail -5
+
 >>hdfs dfs -cat /hadoopfiles/output2.txt| head -5
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/Screen%20Shot%202019-08-24%20at%201.45.12%20PM.png?raw=true)
