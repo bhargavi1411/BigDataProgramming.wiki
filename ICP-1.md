@@ -33,6 +33,15 @@ Now we have to append this sample1.txt with other two files and save it into a n
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/Virtal%20box.png?raw=true)
 
 We can display the first 5 and last 5 lines from output2.txt to check the three files have successfully appended using the commands:
->>
+>>hdfs dfs -cat /hadoopfiles/output2.txt| tail -5
+>>hdfs dfs -cat /hadoopfiles/output2.txt| head -5
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/Screen%20Shot%202019-08-24%20at%201.45.12%20PM.png?raw=true)
+
+We can perform the Visualization using Hue
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_08_2019_13_43_47.png?raw=true)
+
+Here we can see all the files in our folder.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_24_08_2019_13_39_23.png?raw=true)
