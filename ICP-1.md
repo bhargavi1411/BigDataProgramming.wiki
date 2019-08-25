@@ -8,6 +8,8 @@
 
 **Datasets: Shakespeare.txt, word_line.txt**
 
+To perform this task we have used Cloudera.
+
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_08_2019_19_50_49.png?raw=true)
 
 To perform this Icp task we have used the given datasets shakespeare.txt and word_list.txt 
