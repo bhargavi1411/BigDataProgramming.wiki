@@ -1,5 +1,12 @@
-### Visualization Of Hadoop file with Hue
-We have used Cloudera to do this Icp task.
+**Name: Bhargavi Saipoojitha Chennupati**
+
+**Class ID: 12**
+
+**Topic: Cloudera(Configuration/ Hue)**
+
+**Task : Cloudera installations and Visualization of Hadoop File with Hue**
+
+**Datasets: Shakespeare.txt, word_line.txt**
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP1/DOCUMENTATION/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_08_2019_19_50_49.png?raw=true)
 
