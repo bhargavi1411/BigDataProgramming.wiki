@@ -30,6 +30,7 @@ Use Case-1 : Finding the word count for the given input using MapReduce
 
 ### Use Case-2 : Counting the frequency of words in given text file that starts with letter ‘a’
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP2/icp.l.PNG?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP2/icp.k.PNG?raw=true)
 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP2/icp.g.PNG?raw=true)
