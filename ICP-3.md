@@ -25,17 +25,18 @@ In this we have two phases that are map and reduce and one main class for the ma
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_19_44_34.png?raw=true)
 
-Output:
+### Input Matrix : 
 
-Input Matrix : 
+This is the input matrix we have given:
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_19_47_24.png?raw=true)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_19_44_52.png?raw=true)
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_19_45_04.png?raw=true)
 
-Output Matrix : 
+### Output Matrix : 
+
+This is the output matrix we have obtained:
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_19_54_08.png?raw=true)
 
