@@ -48,7 +48,7 @@ This is the output matrix we have obtained:
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_13_06.png?raw=true)
 
-Output Visualization with Hue : 
+### Output Visualization with Hue : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_08_14.png?raw=true)
 
