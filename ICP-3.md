@@ -40,17 +40,13 @@ This is the output matrix we have obtained:
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_19_54_08.png?raw=true)
 
-Output Visualization in Hue : 
-
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_10_49.png?raw=true)
+### Output : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_11_25.png?raw=true)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_12_14.png?raw=true)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_13_06.png?raw=true)
-
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_13_22.png?raw=true)
 
 Output Visualization with Hue : 
 
