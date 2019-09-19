@@ -39,3 +39,30 @@ The constraint to this query is the difference between volumeIN and volumeOuTis 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.1/Screen%20Shot%202019-09-17%20at%2011.21.57%20AM.png?raw=true)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.1/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_16_09_2019_18_50_06.png?raw=true)
+
+### Task 2 : 
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.2/Screen%20Shot%202019-09-19%20at%205.57.04%20PM.png?raw=true)
+
+Question 1 : 
+Using the dataset list the total number of medals won by each country in swimming.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.2/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_16_09_2019_19_25_13.png?raw=true)
+
+Question 2 : 
+Display real life number of medals India won year wise.
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.2/Screen%20Shot%202019-09-19%20at%206.14.18%20PM.png?raw=true)
+
+Question 3 : 
+Find the total number of medals each country won display the name along with total medals.
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.2/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_16_09_2019_19_25_13.png?raw=true)
+
+Question 4 : 
+Find the real life number of gold medals each country won.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.2/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_16_09_2019_19_27_06.png?raw=true)
+
+Question 5 : 
+Which country got medals for Shooting, year wise classification?
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.2/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_16_09_2019_19_35_55.png?raw=true)
+
