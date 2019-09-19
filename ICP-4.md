@@ -66,3 +66,38 @@ Which country got medals for Shooting, year wise classification?
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.2/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_16_09_2019_19_35_55.png?raw=true)
 
+### Task 3 : 
+
+### Question 1 : 
+
+Create 3 tables called movies, ratings and users. Load the data into tables.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.3/Screen%20Shot%202019-09-19%20at%206.24.28%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.3/Screen%20Shot%202019-09-19%20at%206.24.45%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.3/Screen%20Shot%202019-09-19%20at%206.23.50%20PM.png?raw=true)
+
+Question 2 : 
+
+For movies table List all movies with genre of movie is “Action” and “Drama”
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.3/Screen%20Shot%202019-09-19%20at%206.29.39%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.3/Screen%20Shot%202019-09-19%20at%206.30.02%20PM.png?raw=true)
+
+Question 3 : 
+
+For Ratings table List movie ids of all movies with rating equal to 5.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.3/Screen%20Shot%202019-09-19%20at%206.31.16%20PM.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_16_09_2019_20_10_57.png?raw=true)
+
+Question 4 : 
+
+Find top 11 average rated "Action" movies with descending order of rating.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_16_09_2019_20_13_36.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP4/SCREENSHOTS/ICP4.3/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_16_09_2019_20_14_40.png?raw=true)
