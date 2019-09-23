@@ -79,24 +79,30 @@ https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_c
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_11_58_59.png?raw=true)
 
+4. Compute Statistics
 
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_00_19.png?raw=true)
 
+5.To Compute Word count
 
-
-
-Word count
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_02_08.png?raw=true)
 
-For identfying patterns
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_02_16.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_01_49.png?raw=true)
+
+6.For identfying patterns
 
 a) To identify the stocks where difference b/w open and close prices is less than $2.
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_03_34.png?raw=true)![]
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_03_34.png?raw=true)
 
-b)
+b)Top 10 volumes for ibm stocks.
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_02_56.png?raw=true)![]
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_02_56.png?raw=true)
+
+c)
 
 
-
+d)Using regular expression to identify a given input.
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_38_29.png?raw=true)
