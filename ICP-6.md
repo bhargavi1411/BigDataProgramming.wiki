@@ -69,7 +69,7 @@ Part 3 :
 
 1.created a table 'stocks' and described stocks table.
 
-https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_11_52_12.png?raw=true
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_11_52_12.png?raw=true)
 
 2. Loaded stocks.csv into stocks table and displayed stocks table.
 
