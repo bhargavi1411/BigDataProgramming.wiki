@@ -1,9 +1,10 @@
-Name : Bhargavi Saipoojitha Chennupati
-Class ID : 4
- 
-Hadoop and SQL Transfer Tool - Sqoop
+### Name : Bhargavi Saipoojitha Chennupati
 
-Part-1:
+### Class ID : 4
+ 
+### Hadoop and SQL Transfer Tool - Sqoop
+
+### Part-1:
  1. First you need to start the mysql service.
     
     To start mysql you need to type the command "sudo service mysqld start"
@@ -61,3 +62,41 @@ Table acad2 created in mysql for exporting from hadoop to sql.
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_11_31_16.png?raw=true)
 
+
+
+
+Part 3 : 
+
+1.created a table 'stocks' and described stocks table.
+
+https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_11_52_12.png?raw=true
+
+2. Loaded stocks.csv into stocks table and displayed stocks table.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_11_55_42.png?raw=true)
+
+3.Create a table stocks in mysql and export the hive table to mysql using sqoop.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_11_58_59.png?raw=true)
+
+
+
+
+
+
+Word count
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_02_08.png?raw=true)
+
+For identfying patterns
+
+a) To identify the stocks where difference b/w open and close prices is less than $2.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_03_34.png?raw=true)![]
+
+b)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_02_56.png?raw=true)![]
+
+
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_38_29.png?raw=true)
