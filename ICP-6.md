@@ -95,14 +95,18 @@ Part 3 :
 
 a) To identify the stocks where difference b/w open and close prices is less than $2.
 
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/Screen%20Shot%202019-09-23%20at%202.08.30%20PM.png?raw=true)
+
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_03_34.png?raw=true)
 
 b)Top 10 volumes for ibm stocks.
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_02_56.png?raw=true)
 
-c)
+c)To identify stock with the maximum volume(val5) and show it's adjusted closing price(val6), closing price(val4).
 
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/Screen%20Shot%202019-09-23%20at%202.08.47%20PM.png?raw=true)
 
 d)Using regular expression to identify a given input.
+
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP5/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_21_09_2019_12_38_29.png?raw=true)
