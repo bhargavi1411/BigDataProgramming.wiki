@@ -28,12 +28,24 @@
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_57_19.png?raw=true)
 
+### Following are the queries executed using Films Dataset : 
+
+### Query 1 : 
+
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_59_17.png?raw=true)
+
+### Query 2 : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_20_03_13.png?raw=true)
 
+### Query 3 : 
+
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_20_12_37.png?raw=true)
 
+### Query 4 : 
+
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_20_14_31.png?raw=true)
+
+### Query 5 : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_20_16_13.png?raw=true)
