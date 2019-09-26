@@ -17,6 +17,8 @@
    
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_18_25_28.png?raw=true)
 
+3. Here we have created a new collection films and placed the film data in the csv file.
+
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_27_40.png?raw=true)
 
 
