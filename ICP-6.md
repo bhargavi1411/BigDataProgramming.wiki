@@ -1,9 +1,12 @@
-Name : Bhargavi Saipoojitha Chennupati
-Class ID : 4
+### Name : Bhargavi Saipoojitha Chennupati
 
-Topic : 
+### Class ID : 4
 
-Parallel Indexing : Solr and Lucene
+### Topic : 
+
+### Parallel Indexing : Solr and Lucene
+
+1.To Check if Solr is present in the cloudera Hadoop type command solrctl.
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_18_08_56.png?raw=true)
 
