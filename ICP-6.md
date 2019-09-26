@@ -12,6 +12,9 @@
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_18_09_07.png?raw=true)
 
+2. Create a Collection in Solr using the following Commands.
+   Here we have created a collection LogNew2.
+   
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_18_25_28.png?raw=true)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_27_40.png?raw=true)
