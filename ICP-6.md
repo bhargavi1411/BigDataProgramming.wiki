@@ -1,1 +1,31 @@
-icp 5
+Name : Bhargavi Saipoojitha Chennupati
+Class ID : 4
+
+Topic : 
+
+Parallel Indexing : Solr and Lucene
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_18_08_56.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_18_09_07.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_18_25_28.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_27_40.png?raw=true)
+
+
+
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_56_53.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_57_19.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_59_17.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_20_03_13.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_20_12_37.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_20_14_31.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_20_16_13.png?raw=true)
