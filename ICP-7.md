@@ -17,7 +17,7 @@ emp is the table name created with attributes and respective data type and value
 
 Table values can be altered and updated at that particular id. For the above example id=1 i.e, pravalhika value is updated and viewed as shown in below screenshot.
 
-https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP7/t3.PNG?raw=true
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP7/t3.PNG?raw=true)
 
 Here hiredate is changed at id number 2 .
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP7/t4.PNG?raw=true)
