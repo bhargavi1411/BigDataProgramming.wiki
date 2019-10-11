@@ -1,33 +1,45 @@
-A KEYSPACE is created with the name 'test'.
+### Name : Bhargavi Saipoojitha Chennupati
+### Class ID : 4
 
-The class defines the replication strategy i.e.algorithm used to determine the placement of the replicas. The replication factor determines the number of replicas.
-
-
+### Cassandra
 
 cqlsh is a command line shell for interacting with Cassandra through CQL.
 
-
-emp is the table name created with attributes and respective data type and values are inserted into table using the keyword 'INSERT' in the command.
+A KEYSPACE is created with the name 'test'.
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP7/t1.PNG)
 
-'*' derives all the values from the table along with 'SELECT' command. Hence the entire table with respective attributes and values is shown in below screenshot.
+### PROBLEM-1:-
+### List the employeeID,ename,jobtitle,hiredate of the employee from the employee table.
+
+We have created a employee table with attributes ID,Name,Job title,Hire Date.
+
+We have inserted the values into the employee table.
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP7/t2.PNG?raw=true)
 
-Table values can be altered and updated at that particular id. For the above example id=1 i.e, pravalhika value is updated and viewed as shown in below screenshot.
+### PROBLEM-2:-
+### List the name salary of the employee who are clerks.
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP7/t3.PNG?raw=true)
 
-Here hiredate is changed at id number 2 .
+### PROBLEM-3:-
+### List the name,job,salary of every employee joined on 'february12,2000' .
+
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP7/t4.PNG?raw=true)
 
-
-Name, jobtitle and salary of respective id are derived using appropriate SELECT statement.
-
+### PROBLEM-4:-
+### List name and annual salary of all the employees.
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP7/t5.PNG?raw=true)
-UPDATE and ALTER are used in parallel to change certain values for the table.
+
+### PROBLEM-5:-
+
+### Display employees name,salary and manager values of those employees whose salary is 45000 from employee table using SELECT statement.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP7/t7.PNG?raw=true)
+
+### UPDATE and ALTER are used in parallel to change certain values for the table.
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP7/t6.PNG?raw=true)
 
