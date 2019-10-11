@@ -49,3 +49,33 @@
 ### Query 5 : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_20_16_13.png?raw=true)
+
+### Following are the Queries executed on Books Dataset
+
+### Query 1 : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_34_08.png?raw=true)
+
+### Query 2 : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_37_05.png?raw=true)
+
+### Query 3 : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_40_18.png?raw=true)
+
+### Query 4 : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_42_20.png?raw=true)
+
+### Query 5 : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_45_17.png?raw=true)
+
+### Query 6 : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_48_31.png?raw=true)
+
+### Query 7 : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP6/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_23_09_2019_19_49_20.png?raw=true)
