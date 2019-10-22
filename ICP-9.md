@@ -16,7 +16,8 @@ Merge sort works as follows:
 * Divide the unsorted list into n sublists, each containing one element (a list of one element is considered sorted).
 * Repeatedly merge sublists to produce new sorted sublists until there is only one sublist remaining. This will be the sorted list.
 
-Merge Sort Example : 
+### Merge Sort Example : 
+
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP9/DOCUMENTATION/Screen%20Shot%202019-10-22%20at%2011.33.37%20AM.png?raw=true)
 
 ### Code Screenshots : 
