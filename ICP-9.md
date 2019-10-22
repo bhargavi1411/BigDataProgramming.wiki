@@ -1,14 +1,14 @@
-Name : Bhargavi Saipoojitha Chennupati
-Class ID : 4
+### Name : Bhargavi Saipoojitha Chennupati
+### Class ID : 4
 
-Topic  : Apache Spark
+### Topic  : Apache Spark
 
-Task 1 : 
+### Task 1 : 
 
-Create a Map-Reduce Program to perform Merge-Sort Algorithm in Spark.
+### Create a Map-Reduce Program to perform Merge-Sort Algorithm in Spark.
 
 
-Code Screenshots : 
+### Code Screenshots : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP9/DOCUMENTATION/1-CODE.png?raw=true)
 
@@ -16,20 +16,20 @@ Code Screenshots :
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP9/DOCUMENTATION/1-CODE(3).png?raw=true)
 
-Output Screenshot : 
+### Output Screenshot : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP9/DOCUMENTATION/1-OUTPUT.png?raw=true)
 
-Task 2 : 
+### Task 2 : 
 
-Implement Depth First Search in Graph in Apache Spark
+### Implement Depth First Search in Graph in Apache Spark
 
-Code Screenshot : 
+### Code Screenshot : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP9/DOCUMENTATION/2-CODE.png?raw=true)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP9/DOCUMENTATION/2-CODE2.png?raw=true)
 
-Output Screenshot : 
+### Output Screenshot : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP9/DOCUMENTATION/DFS%20output.png?raw=true)
