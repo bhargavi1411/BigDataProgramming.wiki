@@ -1,9 +1,9 @@
-Name : Bhargavi Saipoojitha Chennupati
-Class Id : 4
+### Name : Bhargavi Saipoojitha Chennupati
+### Class Id : 4
 
-Topic : Graph Frames and GraphX
+### Topic : Graph Frames and GraphX
 
-Part –1:
+### Part –1:
 
 1.Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.
 
@@ -95,7 +95,7 @@ Output :
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2012/Documentation/ICP%205.9%20OUTPUT.png?raw=true)
 
-Bonus : 
+### Bonus : 
 
 1.Vertex degree
 
