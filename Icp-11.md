@@ -50,3 +50,18 @@ First execute socketlisten.py and then after execute fullwordcount.py .
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/2/output_socket_listen.JPG?raw=true)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/2/output_word_count_automatic_from_socket.JPG?raw=true)
+
+Bonus : 
+Spark Streaming for Character Frequency using TCP Socket.
+
+Below is the code for streaming character frequency using spark streaming:
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/3/char_freq_code.JPG?raw=true)
+
+Output:
+
+First start the netcat in command prompt with port number 5000 and then execute charfreq.py .
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/3/output_1.JPG?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/3/output_2.JPG?raw=true)
