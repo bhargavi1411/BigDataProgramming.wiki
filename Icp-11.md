@@ -15,3 +15,18 @@
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/1/output_2.JPG?raw=true)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/1/output_3.JPG?raw=true)
+
+### 2.Spark Streamingfor TCP Socket: 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/2/code_word_count.JPG?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/2/output_1.JPG?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/2/code_word_count_automatic_from_socket_listen.JPG?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/2/socket_listen_code_file_stream.JPG?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/2/output_socket_listen.JPG?raw=true)
+
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP%2011/2/output_word_count_automatic_from_socket.JPG?raw=true)
