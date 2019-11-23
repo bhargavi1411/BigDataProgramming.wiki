@@ -28,7 +28,7 @@ Research about success of movies in different categories. This gives the film ma
 
 Model
 Architecture Diagram with explanation
-
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.47.50%20PM.png?raw=true)
  
 
 
@@ -44,18 +44,19 @@ Our input data is runtime tweets data from twitter API. We have collected movie 
 
 The sample dataset is shown below. The comedy movie noelle’s tweets are extracted and this becomes our primary dataset.
  
-
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.48.01%20PM.png?raw=true)
 
 Detail design of Features with diagram : 
 The dataset is obtained using python program which streams twitter tweets data for the given input key word.
 
 We input the search query q= “#moviename” and filepath where the tweets has to be streamed. In the output file location specified, we can find the files which holds the tweets for the input keywords.
  
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.48.10%20PM.png?raw=true)
 We extract 4 movie tweets of each genre. As seen below we have 4 comedy movies tweets files, 4 action movies tweets files and so on.
  
 
 
-
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.48.20%20PM.png?raw=true)
 
 
 
@@ -69,7 +70,7 @@ There is a lengthy regex pattern used which filters and replaces unwanted string
 
 Sample tweet file before preprocessing
 
- 
+ ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.48.26%20PM.png?raw=true)
 
 
 
@@ -78,7 +79,7 @@ Sample tweet file before preprocessing
 
 
 Sample tweet file after pre-processing.
- 
+ ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.48.33%20PM.png?raw=true)
 
 Implementation
 
@@ -126,23 +127,23 @@ Diagrams for results with detailed explanation
 Picture 1 : Hashtag vs count in descending order
 This result shows the movie hashtag trend and how actively movies were discussed. Each of these hashtags were taken from all the input movie files and counted collectively and sorted in descending order.
 
- 
+ ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.48.42%20PM.png?raw=true)
 
 Picture 2: Positive Tweets categorized from movie tweets	.
 Each movie file is checked against a list of positive, negative and neutral words data list. If the tweet has positive words, it is categorized as a positive tweet and written onto the file.
  
-
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.48.49%20PM.png?raw=true)
 
 Picture 3 : Negetive Tweets categorized from movie tweets	.
 Each movie file is checked against a list of positive, negative and neutral words data list. If the tweet has negetive words, it is categorized as a negetive tweet and written onto the file.
 
  
-
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.48.54%20PM.png?raw=true)
 
 Picture 4: Neutral Tweets categorized from movie tweets	.
 Each movie file is checked against a list of positive, negative and neutral words data list. If the tweet has neutral words, it is categorized as a neutral tweet and written onto the file.
  
-
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.49.01%20PM.png?raw=true)
 
 Picture 5:  Movie review based on positive tweet count
 Each movie’s positive, negative and neutral tweet counts are compared.
@@ -150,7 +151,7 @@ If a movie has a higher positive tweet count, it is categorized as a successful 
 If a movie has a higher negative tweet count, it is categorized as a movie which was not well received by the audience and has certain elements which are not liked by them.
 If a movie has a higher neutral reviews, it is categorized as a movie which failed to make an impression positive/negative on the audience. This may be categorized as a movie which does not have any great elements, but also lacks the elements which audience dislike.
  
-
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.49.10%20PM.png?raw=true)
 
 
 Picture 6 : The grand result of genre popularity
@@ -161,10 +162,10 @@ The picture shows 2 results
 
  
 
-
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.49.16%20PM.png?raw=true)
 
 The output data is written in csv file too, so that data can be imported into hive for querying.
-
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.49.31%20PM.png?raw=true)
  
 
 
