@@ -75,5 +75,5 @@ We perform BFS for those elements with id = Japantown to dock count value less t
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/Bonus(2).png?raw=true)
 
-Output: 
+### Output: 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/Bonus2.png?raw=true)
