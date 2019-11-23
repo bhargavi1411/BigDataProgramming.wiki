@@ -10,3 +10,20 @@
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6.1.png?raw=true)
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6.2.png?raw=true)
 
+2.Triangle Count
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6(3).png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6.3.png?raw=true)
+
+3.Find Shortest Paths w.r.t. Landmarks
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6(4).png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6.4.png?raw=true)
+
+4.Apply Page Rank algorithm on the dataset.
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6(5).png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6.5.1.png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6.5.2.png?raw=true)
+
+5.Save graphs generated to a file.
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6(6).png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6.6.png?raw=true)
