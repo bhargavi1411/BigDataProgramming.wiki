@@ -27,3 +27,13 @@
 5.Save graphs generated to a file.
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6(6).png?raw=true)
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/ICP6.6.png?raw=true)
+
+BONUS : 
+1.Apply Label Propagation Algorithm
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/Bonus1(1).png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/Bonus1.1.png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/Bonus1.2.png?raw=true)
+
+2.Apply BFS algorithm
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/Bonus(2).png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/M2-ICP6/SCREENSHOTS/Bonus2.png?raw=true)
