@@ -22,7 +22,9 @@ To implement MapReduce algorithm for finding Facebook common friends problem and
 
 ### Task 2 : 
 a.Create  a  Spark  DataFrame  using  one  of  datasetsandtry  to  use  all  different StructType.
+
 b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
+
 c.Perform  any  5  queries  in  Spark  RDD’s  and  Spark  Data  Frames.  Compare  the results.(  for  e.g. Selecting  no  of  times  Brazil  won  the  World  Cup  ,  Selecting  the Argentina WorldCup statistics etc)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/2%20-%20code%20(1).png)
@@ -64,7 +66,9 @@ Perform Word-Count on Twitter Streaming Data using Spark.
 ### Task 4 : 
 
 Perform the following tasks
+
 a.Perform Page Rank
+
 b.State importance of using graphx on the chosen dataset.
 
 ### Code Screenshots : 
