@@ -5,11 +5,27 @@ Team 7
 						Bhargavi Saipoojitha Chennupati : 4
 						Bhavana Deepthi Kota : 16
  					
-  Increment - 2
+  
+FINAL REPORT
+Motivation : 
 
-Introduction:
+Twitter is a popular microblogging site which provides us with the dataset of any scope (Ex: Movies, sports, politics etc). Opinion mining or sentiment analysis is determining whether a piece of writing is positive, negative or neutral, this can be extremely important and useful. The uses of the opinion analysis can be numerous such as predicting the election results, what people like about the upcoming movie / sports event, how any event organized in the city is carried on etc. Availability of the public opinions is important, it can guide correction that can be made to any event, resolution of any confusion etc.
 
-This phase is an extension and improvement over previous increment 1. In it, movie’s tweet extraction and hashtag count were implemented using map reduce algorithm. In this increment 2, we perform sentimental analysis on the movies released in 2019 and find the popular and most successful genre of 2019.   
+Significance :
+
+It is important to know what the target audience / consumer thinks of the products/ services developed. Twitter is a platform where people can share their experiences and thoughts. Collecting this data and analyzing it provides deep insight into the behaviors of a society, audience etc and hence helpful and beneficial products can be made and released/launched.
+
+
+Objective : 
+
+The goal of our project is to do sentiment analysis on the tweets about few movies released in 2019 belonging to different genres and determine their reception by people and to draw conclusions about the popular and most successful genre of 2019. 
+
+Features : 
+
+•	Hash tag wise tweet count
+•	Most discussed hashtag
+•	Sentiment Analysis of tweets ( positive, negative or neutral )
+•	Find most successful genre of 2019
 
 
 Use case : 
