@@ -81,3 +81,7 @@ b.State importance of using graphx on the chosen dataset.
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/4output.png?raw=true)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/output4.png?raw=true)
+
+2. State importance of using graphx on the chosen dataset.
+For group-data in scala,
+The goal of the GraphX project is to unify graph-parallel and data-parallel computation in one system with a single composable API. The GraphX API enables users to view data both as graphs and as collections (i.e., RDDs) without data movement or duplication.You can view the same data as both graphs and collections, transform and join graphs with RDDs efficiently.GraphX is Apache Spark's API for graphs and graph-parallel computation. It extends the Spark RDD by introducing a new Graph abstraction: a directed multigraph with properties attached to each vertex and edge. GraphX library provides graph operators like subgraph, joinVertices, and aggregateMessages to transform the graph data. It provides several ways of building a graph from a collection of vertices and edges in an RDD or on disk. GraphX also includes a number of graph algorithms and builders to perform graph analytics tasks.
