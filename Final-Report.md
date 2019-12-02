@@ -1,13 +1,13 @@
-Twitter Sentiment analysis
+### Twitter Sentiment analysis
 
-Team 7
-						Madhuri Sarode : 24
-						Bhargavi Saipoojitha Chennupati : 4
-						Bhavana Deepthi Kota : 16
- 					
-  
-FINAL REPORT
-Motivation : 
+### Team 7
+### 						Madhuri Sarode : 24
+### 						Bhargavi Saipoojitha Chennupati : 4
+### 						Bhavana Deepthi Kota : 16
+###  					
+###   
+### FINAL REPORT
+### Motivation : 
 
 Twitter is a popular microblogging site which provides us with the dataset of any scope (Ex: Movies, sports, politics etc). Opinion mining or sentiment analysis is determining whether a piece of writing is positive, negative or neutral, this can be extremely important and useful. The uses of the opinion analysis can be numerous such as predicting the election results, what people like about the upcoming movie / sports event, how any event organized in the city is carried on etc. Availability of the public opinions is important, it can guide correction that can be made to any event, resolution of any confusion etc.
 
@@ -16,11 +16,11 @@ Significance :
 It is important to know what the target audience / consumer thinks of the products/ services developed. Twitter is a platform where people can share their experiences and thoughts. Collecting this data and analyzing it provides deep insight into the behaviors of a society, audience etc and hence helpful and beneficial products can be made and released/launched.
 
 
-Objective : 
+### Objective : 
 
 The goal of our project is to do sentiment analysis on the tweets about few movies released in 2019 belonging to different genres and determine their reception by people and to draw conclusions about the popular and most successful genre of 2019. 
 
-Features : 
+### Features : 
 
 •	Hash tag wise tweet count
 •	Most discussed hashtag
@@ -28,7 +28,7 @@ Features :
 •	Find most successful genre of 2019
 
 
-Use case : 
+### Use case : 
 Research about success of movies in different categories. This gives the film makers an idea about what genre movies are popular and liked by audience. This also gives commercial advantage, for investment.
 
 
@@ -42,16 +42,16 @@ Research about success of movies in different categories. This gives the film ma
 
 
 
-Model
-Architecture Diagram with explanation
+### Model
+### Architecture Diagram with explanation
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.47.50%20PM.png?raw=true)
  
 
 
 
-Dataset
+### Dataset
 
-Detailed description of Dataset : 
+### Detailed description of Dataset : 
 Our input data is runtime tweets data from twitter API. We have collected movie tweets belonging to the following genres
 1.	Comedy
 2.	Action
@@ -183,12 +183,25 @@ The picture shows 2 results
 The output data is written in csv file too, so that data can be imported into hive for querying.
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-11-22%20at%2011.49.31%20PM.png?raw=true)
  
+Tableau
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/positive%20tweet%20.png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/movie%20name%20and%20negative%20tweet%20count.png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/genre%20and%20neagtive%20tweet.png?raw=true)
 
+### Hive Integration
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/Screen%20Shot%202019-12-01%20at%202.08.37%20PM.png?raw=true)
 
+positive tweet query
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/positive%20tweet%20query.png?raw=true)
 
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/positive%20tweet%20output.png?raw=true)
+negative tweet query
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/neative%20tweet%20query.png?raw=true)
 
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/negative%20tweet%20output.png?raw=true)
 
-
+positive and kid
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/Project_TwitterSentimentAnalysis/screenshots/output%20positive%20and%20kid.png?raw=true)
 
 Project Management
 
