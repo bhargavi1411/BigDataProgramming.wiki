@@ -51,17 +51,22 @@ c.Perform  any  5  queries  in  Spark  RDD’s  and  Spark  Data  Frames.  Compa
 Perform Word-Count on Twitter Streaming Data using Spark.
 ### Code Screenshots : 
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/Screen%20Shot%202019-12-01%20at%209.32.18%20PM.png?raw=true)
+The twitter tweets are streamed using python program. The tweets are in english and for the keywords sprak, hadoop etc.
+The tweets are streamed using socket on localhost 9999
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/Screen%20Shot%202019-12-01%20at%209.32.27%20PM.png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%201%20(1).png)
 
-### Output : 
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%202%20(2).png)
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/Screen%20Shot%202019-12-01%20at%209.32.42%20PM.png?raw=true)
+The Scala program which reads the tweets from the port is as shown below. The program listens on port 9999 and reads the tweets, splits each line using delimiter space " " and then counts them.
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/Screen%20Shot%202019-12-01%20at%209.32.51%20PM.png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%203%20(3).png)
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/Screen%20Shot%202019-12-01%20at%209.33.00%20PM.png)
+Each word against its count as appeared in the tweets is printed
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%204%20(4).png)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%205%20(5).png)
 
 ### Task 4 : 
 
