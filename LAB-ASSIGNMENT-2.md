@@ -56,17 +56,17 @@ The tweets are streamed using socket on localhost 9999
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%201%20(1).png)
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%202%20(2).png)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%202%20(1).png)
 
 The Scala program which reads the tweets from the port is as shown below. The program listens on port 9999 and reads the tweets, splits each line using delimiter space " " and then counts them.
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%203%20(3).png)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%203%20(1).png)
 
 Each word against its count as appeared in the tweets is printed
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%204%20(4).png)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%204%20(1).png)
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%205%20(5).png)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/LAB2/Documentation/File%205%20(1).png)
 
 ### Task 4 : 
 
