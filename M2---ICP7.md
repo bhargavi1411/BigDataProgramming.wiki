@@ -61,3 +61,31 @@ Output Screenshots :
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-RF4.png)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-RF5.png)
+
+Clustering
+A.k-means clustering
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/Kmeans_code.png?raw=true)
+
+Output : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Kmeans1.png)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Kmeans2.png)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Kmeans3.png)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Kmeans4.png)
+
+B.Logistic Regression
+Logistic regression is a popular method to predict a categorical response. It is a special case of Generalized Linear models that predicts the probability of the outcomes. In spark.ml logistic regression can be used to predict a binary outcome by using binomial logistic regression, or it can be used to predict a multiclass outcome by using multinomial logistic regression. Use the family parameter to select between these two algorithms, or leave it unset and Spark will infer the correct variant.
+
+Code Screenshots : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/LR_code.png?raw=true)
+
+Output Screenshots : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-LR1.png)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-LR2.png)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-LR3.png)
