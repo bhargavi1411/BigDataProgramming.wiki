@@ -64,7 +64,8 @@ Subsampling the original dataset on each iteration to get a different training s
 
 ###  TASK 2 : Clustering
 ### A.k-means clustering
-
+K-means clustering is one of the simplest and popular unsupervised machine learning algorithms.
+Typically, unsupervised algorithms make inferences from datasets using only input vectors without referring to known, or labelled, outcomes.
 ### Code Screenshots : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/Kmeans_code.png?raw=true)
