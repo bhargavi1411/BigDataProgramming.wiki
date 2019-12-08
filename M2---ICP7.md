@@ -44,6 +44,20 @@ Training The randomness injected into the training process includes:
 
 Subsampling the original dataset on each iteration to get a different training set (a.k.a. bootstrapping). Considering different random subsets of features to split on at each tree node. Apart from these randomizations, decision tree training is done in the same way as for individual decision trees.
 
+Code Screenshots : 
+
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/RF_code1.png?raw=true)
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/RF_code2.png)
+
+Output Screenshots : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-RF1.png)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-RF2.png)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-RF3.png)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-RF4.png)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-RF5.png)
