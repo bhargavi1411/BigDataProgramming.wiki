@@ -20,3 +20,30 @@ Output Screenshots :
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive5.png?raw=true)
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive2.png?raw=true)
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive1.png?raw=true)
+
+B.Decision Tree
+Decision trees and their ensembles are popular methods for the machine learning tasks of classification and regression. Decision trees are widely used since they are easy to interpret, handle categorical features, extend to the multiclass classification setting, do not require feature scaling, and are able to capture non-linearities and feature interactions. Tree ensemble algorithms such as random forests and boosting are among the top performers for classification and regression tasks.
+
+The decision tree is a greedy algorithm that performs a recursive binary partitioning of the feature space. The tree predicts the same label for each bottommost (leaf) partition. Each partition is chosen greedily by selecting the best split from a set of possible splits, in order to maximize the information gain at a tree node. In other words, the split chosen at each tree node is chosen from the set argmaxsIG(D,s) where IG(D,s) is the information gain when a split s is applied to a dataset D.
+
+Code Screenshots : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/DT_code.png?raw=true)
+
+Output Screenshots : 
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-DT1.png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-DT2.png?raw=true)
+
+3.Random Forest
+Random forests are ensembles of decision trees. Random forests are one of the most successful machine learning models for classification and regression. They combine many decision trees in order to reduce the risk of overfitting. Like decision trees, random forests handle categorical features, extend to the multiclass classification setting, do not require feature scaling, and are able to capture non-linearities and feature interactions.
+
+Basic algorithm Random forests train a set of decision trees separately, so the training can be done in parallel. The algorithm injects randomness into the training process so that each decision tree is a bit different. Combining the predictions from each tree reduces the variance of the predictions, improving the performance on test data.
+
+Training The randomness injected into the training process includes:
+
+Subsampling the original dataset on each iteration to get a different training set (a.k.a. bootstrapping). Considering different random subsets of features to split on at each tree node. Apart from these randomizations, decision tree training is done in the same way as for individual decision trees.
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/RF_code1.png?raw=true)
+
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/RF_code2.png)
