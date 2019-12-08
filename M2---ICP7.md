@@ -10,17 +10,13 @@ Naive Bayes is a simple multiclass classification algorithm with the assumption 
 
 Code Screenshots : 
 
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive6.png?raw=true)
-![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive7.png?raw=true)
+![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/NB_code.png?raw=true)
 
 Output Screenshots : 
 
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive2.png?raw=true)
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive3.png?raw=true)
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive4.png?raw=true)
-
-
-
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive5.png?raw=true)
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive2.png?raw=true)
 ![](https://github.com/bhargavi1411/BigDataProgramming/blob/master/ICP14/Documentation/File-Naive1.png?raw=true)
